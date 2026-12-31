@@ -1,0 +1,1839 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="HnosGonzalez.exe" version="1.0.0.59" publicKeyToken="0d93dcfd68edd9a4" language="neutral" processorArchitecture="msil" type="win32" />
+  <description asmv2:iconFile="Hnos Gonzalez.ico" xmlns="urn:schemas-microsoft-com:asm.v1" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="Launcher" version="8.0.0.0" language="neutral" processorArchitecture="msil" />
+    <commandLine file="Launcher.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!--
+          Opciones del manifiesto de Control de cuentas de usuario
+          Si quiere cambiar el nivel de Control de cuentas de usuario de Windows, reemplace el
+          nodo requestedExecutionLevel por alguno de los siguientes.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+         Si desea usar la virtualización de archivos y del Registro para la
+         compatibilidad con versiones anteriores, elimine el nodo requestedExecutionLevel.
+    -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Launcher.exe" size="17792">
+      <assemblyIdentity name="Launcher" version="8.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>gZ1TlDN0PMjsAnAa3p2AXUSs4yzcIOQOZu7RwEFQec0=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="Asa\HnosGonzalez.resources.dll" size="3072">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>3cGg279JN7NIvjZXXBiEFXaxcwRKK9jTvuUFpGduSDU=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="ClosedXML.Parser.dll" size="192000">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>jTbnW5sjjlfd1BItDi9hBazchzvOLylyd64KJd32EOs=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="ClosedXML.dll" size="1691136">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>qywEh7ovGZmG5uR6KV2x7M0sm3ilXI/ICMWLhfpZqP0=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="CommunityToolkit.Common.dll" size="35624">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>XAreEGwhJT7xMquhDIJLWOcFDjYUw2ctVRALUrO108g=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="CommunityToolkit.Diagnostics.dll" size="107304">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>qSlbk0UHmGB9hKfCntOuDJmIqePPUuCMosUCiKl1wrA=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="CommunityToolkit.Mvvm.dll" size="120616">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>8ni2zfKv8v+yfwHYPIirGvVA1FtBEpJ082fuvGAawAs=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Cyotek.Drawing.BitmapFont.dll" size="46168">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>Ymnk/MCWj1qL0+Xa6+JJX1I3z9tqPqZLzkJQ26X6MNg=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="DocumentFormat.OpenXml.Framework.dll" size="471152">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>3a4fNOeJcacxGT5FnDrtVDFPk6VNUcJFfhLMwWm/VmM=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="DocumentFormat.OpenXml.dll" size="6349424">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>WgwjenRn3ehbzkAtEkt6B3d1MWB4N+tZ7mKpp5kF/0M=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="ExcelNumberFormat.dll" size="30720">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>18Rbjk4QJ4MeL8jN+UH69R0opm/qz8qqc32nMmLntQc=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="GMap.NET.Core.dll" size="2996736">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>WMdV/Pxlzd6lYQI9c26JkfCtadpeE3jepZ6YxduQG4Y=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="GMap.NET.WindowsForms.dll" size="150528">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>dB4ajwWGOFaiXRAb01v5fLoLY38MBOy0MsHYWnjvE2U=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="HelixToolkit.Geometry.dll" size="94720">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>hINYjVIg8eSURPpaH+xO97lAuaK+VFFg+Nfz9BLvXoQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="HelixToolkit.Maths.dll" size="187904">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>Q5ehdnDB01kmcq2kJfomqkE0Za53szvFHMdov4GAzvU=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="HelixToolkit.SharpDX.dll" size="1681408">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>bf4OA0V6LAJioNe7R5MFaccYI1mtOeZsM87xsTQGhA0=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="HelixToolkit.Wpf.SharpDX.dll" size="671744">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>lz/SREzUPWT+uC1+m1xJuZ5yXOiUiWm12soTtVnHsxs=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="HelixToolkit.Wpf.dll" size="574976">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>6DNnmMdtP0S7JfbNsyx0eHGVVQOEKnF8S7HHOPK9ohY=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="HelixToolkit.dll" size="31744">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>5sPO2jifL1yXb+Ns7lJsSgiIfymnmfTx42BOxMKGXVs=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Hnos Gonzalez.ico" size="45245">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>cMZmUNLuLeOVCz4+yQizvZWxBMtLxNjRpk3wG2qFvd0=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="HnosGonzalez.deps.json" size="49202">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>37cofTDKtClbH5WpGJAes8eLGy7K3UxC5vs5RVSh0TM=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="HnosGonzalez.dll" size="42639744">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>vjmE4Ya1BMV/Y583+hd+EI2UpJvRD8m7RfHL4CLHk18=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="HnosGonzalez.exe" size="198016">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>HB0e3dNgaoF4ha3v94JUpHd+OhPbal4z9MkcZdiOYAo=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="HnosGonzalez.runtimeconfig.json" size="565">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>+WuPz8nuaSe8z3iNT8Vp/7ur9jfF8xoloMCOzX4Zr84=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Microsoft.CodeAnalysis.CSharp.dll" size="6523664">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>xG6ISj8pEP1gmLEEExyuYAwXFq4Usn/+LSLFTH9x/xE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Microsoft.CodeAnalysis.dll" size="2985224">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>jZGbzz4vDnTcHnnHE/BpNCAc0jOK0juaQw5TlE68BAg=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Microsoft.Data.Sqlite.dll" size="173088">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>KZgZVpVdo2mQs8/JP+UFl+6srmaWY+IwvvUZ1Wk7svs=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Microsoft.EntityFrameworkCore.Abstractions.dll" size="34848">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>XLzhJfpwBsDDs0mQ24C4zQzC4RpHsLkq2ZYkxb1/sJI=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Microsoft.EntityFrameworkCore.Relational.dll" size="1980448">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>KBUnC9piDqXlOtB6brCxiLDX77rCQa9a7frF253bFZA=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Microsoft.EntityFrameworkCore.Sqlite.dll" size="255520">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>51G0Q5ym66pnkkIwODhbObxZK9Ixv+I0F/QZmg9+V+c=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Microsoft.EntityFrameworkCore.dll" size="2520096">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>pmJkqxAlnAz2VcDhIWk2Jp9tMuHwNn5Zi0l1KpBhSuE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Microsoft.Extensions.Caching.Abstractions.dll" size="31008">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>Mcrr+DS22ohpakoh7LOO7/8mI6UxvpJfa9J3GVg+4+I=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Microsoft.Extensions.Caching.Memory.dll" size="42656">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>eQDXpHJK67qExYwuTyns8SV8cAMkXAtHTNPzjfbnEpE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Microsoft.Extensions.Configuration.Abstractions.dll" size="27936">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>/vzbJnpzCZy5Dlr1a17yvKWb7ZdDObOmgQNSveI1N6Y=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Microsoft.Extensions.DependencyInjection.Abstractions.dll" size="63768">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>Z/pDJQANsBfcDDWCm0FvAk8ELSTvuGi88XqJXuZQCpM=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Microsoft.Extensions.DependencyInjection.dll" size="92320">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>jW57ZMzlVPCg+9srqAdFiV+gtObMN4uf7f6M6G8NiuQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Microsoft.Extensions.DependencyModel.dll" size="79624">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>c+adoqRGLc3IkTanQcQWMaIbr1vRNi2LJz7riqRR8VM=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Microsoft.Extensions.Logging.Abstractions.dll" size="65320">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>RcIlJCGFQXF+SgreNoR8HNpJIfWUW0l1oceN3+Aj0LE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Microsoft.Extensions.Logging.dll" size="50848">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>QzCl7+nREK+3+OVn1bQ+7pduD39oAtE6IRtl10dSkXk=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Microsoft.Extensions.Options.dll" size="64672">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>X5sOWJ8c6cplZYjNkswL1TgD/frSWPspFqqhSu3OaCw=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Microsoft.Extensions.Primitives.dll" size="43680">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>RG/xbpA+dHlViBbiE6Ot7pocGtrWWlbYU4AbEJM+Kdc=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Microsoft.Web.WebView2.Core.dll" size="589272">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>jOVB+rnWM0qXtpgeL/GnKqeXnfkT6Ty1vhU23gZnzF0=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Microsoft.Web.WebView2.WinForms.dll" size="38360">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>SSHBezz4Ilo4CrGgdoL6V/y1DcQmaaAQ6Kyyhzn0GNQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Microsoft.Web.WebView2.Wpf.dll" size="83032">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>2Qs1p4BEElUDZAiNjdBAJCLRuiPI8LKoRcBD0DLcAwQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Nelknet.LibSQL.Bindings.dll" size="50176">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>34SWL2sGQwmlqIlv9FDK/JTT6mjEa1Ds1fztdUoqhN0=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Nelknet.LibSQL.Data.dll" size="268800">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>7B9v6Ox0Cgo9osjmDf4LypnlC3pGLUfgavemISIWVmw=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Newtonsoft.Json.dll" size="723368">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>oowlHf422IHp4kYuFxRBuLDsFW/j9FJgLJFJsbnv4Fs=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="RBush.dll" size="34816">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>BH5IqwWKeDodACHt6awjjhWO1D+iNooV/UzNj5IKtqE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\1.jpeg" size="55520">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>UC/onIIW6p3NbwoogtQ76Ihr/l3Bx3c8iNnLSnRXWTU=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\10.jpeg" size="51529">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>PTFldZ1RUDqWnLPutM2s5BDKPzppH0+RJRL1N3Bpl/o=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\100.png" size="1021363">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>4Vl6l/d9Y56zr04u6Pcsj2WyhQqlBPZ3A1CfJ5RMchw=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\101.png" size="1023466">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>x4bcCpM0swSIEO77BKSgwRg/fiEANWoFg1VRVM8lH4c=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\102.png" size="950574">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>QhL/FKSJDUM5Ws0uXjNVW4GW7myAer7cmSs2+29H69o=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\103.png" size="864515">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>FeiEqw7NT6wYQbJv2Kt2+B4c/Wy4/oMPKzwXaU1B770=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\104.png" size="761236">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>jnWBUE/MNwoblfjYO9OeOLXBs0/tb8RF8WY8oaJWG0A=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\2.jpeg" size="53844">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>bcmn3T0YtuxUv4NJ188iEUxrL9Kj7JKNA7ckWrxIltQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\200.jpeg" size="32198">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>JQnr33q9qO6+TDhwtwXTaCQ0hyAgYW4MDu0ntYsd/+c=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\201.jpeg" size="33645">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>WS5vzkhb1yrTIrlc9dAwyjttrJCPysrCEe6FnrOm4Lg=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\202.jpeg" size="36282">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>AWtfBwHURhki8/2ob04GLEPFd0ILSYjH9eZV8tBRRhI=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\203.jpeg" size="33035">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>4SUdy9cY1iSoggUjlMj5Devr5kNYd0o0nU4I2aQsivI=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\204.jpeg" size="32203">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>BlooVpBCRI11s18v2LLtPUJCbdvToujmwcGhZlL89Bk=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\205.jpeg" size="33800">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>OFa3WaO8OZ4L+Uu/IResGrOMJ8028SEYnEe7RtOWPHw=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\206.jpeg" size="48194">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>bohYjZMu3UEzog1AGigY+yuT2LJzKm3wTzVTJchf5Mo=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\207.jpeg" size="47682">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>aq/pvtHHyHQ0FcqGdUDd1kCF96M2bXBY23JDjNL9SJQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\208.jpeg" size="34129">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>gCqifNULJvPnfo2A+RmIGkUL9hGmeoSscMNMdFHghjQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\209.png" size="1934922">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>8Jwl4TCXcEuNdWwVRbPajUCrK27Yhh20CXCGtgPpb9U=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\210.png" size="1991483">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>aLp7AtdUOd8zLOpoOibJfzQB9pFALqnJj9kOCOXANjI=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\211.png" size="1836259">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>bvnA/NMKPuk6At+dGV5FjE6od5+YtMdeSMU0uRLobIE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\3.jpeg" size="53789">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>8NRA5eSGmnZXl5EpWthzmiBHVGc4yaiIsPu1D9yXiA8=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\300379e4-8d67-4860-b5fe-04eaaa63a732.png" size="396376">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>N+orCAoEFh9LOmu6sfl089vBhU/IxhQUCZy4GRRQhxo=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\4.jpeg" size="57544">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>eCw+77qOH3d3fDalPas61c3f8eaZYcLnqfWm8HwTVl8=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\5.jpeg" size="51346">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>SeqaWF0KGF8x32a/4llcqR6DjOF9s4tN13GLFZ+h9AU=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\500.png" size="845777">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>gIlNq9SMtVq+HOIuqzUZSWoa5xfEqvdlSbnkzemwnyQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\501.png" size="1066483">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>TQORzS9SQjTSSPcZq7SWWZedxuo+rqKmVk6BQdNBRJw=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\522.png" size="654651">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>uGmmVyDC/6J5diocFqbPYD+aVbCDdToQEAB8VdzAXPM=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\6.jpeg" size="61130">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>nJEraPsLjvLFbdeM+xYdZesMHLQByGRHo83tc4M62JQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\7.jpeg" size="54798">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>uAiYuDQzrC8SiGPtkZcPimTrplhPjigL9l/RwdJ7X/U=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\8.jpeg" size="52759">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>sBAx0x+wMLngO1SEfDn0Wa9BCZAKPt8lqeGtd9SOPjI=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\9.jpeg" size="47425">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>/E6jbK5w0Pukg+R3A+/+wrXAoRlXThqWw8cq4nbVgvs=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\CAOBA.jpg" size="326533">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>bXSB0Ct/L2zdtwtxhE/dhNcIKjJKoNQS2AuyJwc7KkU=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\CEREZO.jpg" size="635336">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>nDifFWKbFf0IRtfOzIdKBozzOOqRQpMqUq3OPE9mqcE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\ChatGPT Image 13 mar 2026, 11_17_11.png" size="1570930">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>tVbDCmzDwgdVCSWdm4B7+5e6tOQWDR812h8I0OUjJVI=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\Copilot_20260122_111647.png" size="1010185">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>a6PuZ3B/tgjSJaI1wvyyizznUMp9RwjyrpQF2tS1cfY=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\DM.jpg" size="209697">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>d0i+AlyCo0aKepjtTlkCKdBlJPHhcYr48hdedEXOEBI=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\HAYA.jpg" size="523638">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>LBk4JlD5hsA1s1Cidsl8Q2h9g7C6h8n85OczBLcCf/w=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\IROKO.jpg" size="353374">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>CNNzuBA7nLjq/qDr1Z0MbhrYsgnVvdn3Zy6g94FNPg4=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\LogoEmpresaA.png" size="1187932">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>z6onkrqjMxfxTXi+5VRQYJ7eCroH/T7BpFmnn7Fq4+A=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\LogoEmpresaB.jpg" size="238589">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>2UEZ22zrtsKBqqLs4ucir4RKVCBu9BS4c8h/DsEkRFI=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\LogoEmpresaC.png" size="2035769">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>uWdoQJqr1SeCufzfLlonY69Ds6HCT/r2I2fJijnWXCg=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\MAPLE.jpg" size="243706">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>Od1GEFwojPE+33pqOxSx1rumpoYLQLjR+g+0giE3Ot4=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\MELAMINA BLANCO NIEVE.jpg" size="10495">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>SyRPVnm2CogJKkw6qUEY+0e89yzV4Uk80viNkipYbnY=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\MELAMINA BLANCO ROTO.jpg" size="10496">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>N6Te79ipLeAJKbEaVLkWZW4A+iAmvhX2FaZQWok1gMI=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\MELAMINA HAYA.jpg" size="274657">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>ejKlQZ+76c9SCplT5NVwPYxkp/NFAGfV186hLQEPGUw=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\MELAMINA NOGAL CLARO.jpg" size="592833">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>DgZsmHbcJRfyVx89F36JK1YxAg0nsWz9OFqAppST/eo=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\MELAMINA NOGAL MEDIO.jpg" size="291793">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>3ySy3u3SDZJBSrp8pZmCgRFa3WYCqPry63KYKGB1kk8=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\MELAMINA NOGAL OSCURO.jpg" size="407206">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>iDz1NqUe4+lH5NaicI7uoqdTbo7m2g+dozFlITzh000=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\MELAMINA ROBLE BLANCO.jpg" size="438198">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>BK0WDjZ4D2a8q8vuv+4XPLGyAShkuT4E00vUJ8EgaWA=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\MELAMINA ROBLE CLARO.jpg" size="642809">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>qtS1ej+GYRkIAgcjonZdr8xeVg2F2kDS8n6uhy7tSTs=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\MELAMINA SAPELLY.jpg" size="837213">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>D2cr+yBUcZ/Ly5XFFcSEmcx4LpiGwIbF+8N+vkFX2gM=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\NOGAL OSCURO.jpg" size="618034">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>eBoXPPvhsRoA0vc6dza322+Qjke7rY6q+dWcNkkKuFc=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\NOGAL.jpg" size="537850">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>FnyT1sDtH1QudQOO8ZATv1YYhXvMTM0SoA5RJEKQ3x0=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\PINO.jpg" size="293948">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>8vHZpcm6zFvJFK0wkZQlkf+BI+0eySNBZoWc2Exrdv8=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\ROBLE CALRO.jpg" size="612194">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>ulARgAKeyIBOQwF35NZ0Rtojo75NXbrZSkmN4HAyQnU=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\ROBLE MEDIO.jpg" size="696814">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>9xXtPkNG6U+XHvjdYSIf9sx3SIbCD2U4HgHh3AuwpjQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\ROBLE.jpg" size="642809">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>qtS1ej+GYRkIAgcjonZdr8xeVg2F2kDS8n6uhy7tSTs=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\SAPELLY OSCURO.jpg" size="761543">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>CSqzRlpqJLJNCS6oaGXzMsO9I5uOsv1mS3A1cIIDGj8=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\SAPELLY.jpg" size="710600">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>r+58+y7BcW7ccS+SnNs9PfusWguikOJZQ7RHKoFEu68=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\TECA.jpg" size="612194">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>ulARgAKeyIBOQwF35NZ0Rtojo75NXbrZSkmN4HAyQnU=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\WhatsApp Image 2026-09-20 at 20.59.53.jpeg" size="12151">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>nI/46IRo3QQOYBFTAvLGTYm2GloPgrJ3Yvgjunm3Fuw=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\WhatsApp Image 2026-09-20 at 20.59.531.jpeg" size="12151">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>nI/46IRo3QQOYBFTAvLGTYm2GloPgrJ3Yvgjunm3Fuw=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\image (5).png" size="545562">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>R3LkvpF2OxFfKyZRxJVwjhrOExwJmBoumGfJm11JPy0=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\metopa_alas_ancla_verde.png" size="159893">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>6obKlc0p00E9pyWGa6sKwZjiMH82Yz+9wbkS2ilqQUM=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\metopa_arcos_feria_tallado.png" size="442770">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>eYY4rAMtt87Zxm4YNW9fsDm4GBCfkz+ptDuv7jI+XKM=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\metopa_banderas_naval_station.png" size="191457">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>sSxiD2EKDKoJMmyyB7dVFW6DG0WqWO1qxylWvM4fBWY=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\metopa_ej_ancla.png" size="25450">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>Dl0mAzR6XIh4YYRhoBi886WjyfR2/+Ql4reFffHVkJY=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\metopa_ej_banderas.png" size="104116">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>vuFeU0seJBuduRIpP/BeHYTHLcYXoe+JY1k1CFVXG5M=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\metopa_ej_mapa.png" size="27598">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>auTIAiM3y3YCanWeYSsAktOJKjO9g/f/d+/2ekO6Fp0=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\metopa_ej_toro.png" size="57242">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>p9cp3jLORTj7YiqEgmVhHvsxEjqjryJS/PXpk5wK/wA=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\metopa_eod_8.png" size="251755">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>0hFolmgJpXUyUkPYruxhgCPKT6RUd/p7yE68CBoBkpc=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\metopa_fdrmc_detachment_rota.png" size="382944">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>h8y1pRWVzC9RtClcKFI6svvhSJloeenJRZ0p3fMGNh4=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\metopa_fdrmc_redondo.png" size="591403">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>SLQss0JzTAjZuOPBBFYnAFLH3rUi5LLe2K07OwB8qL4=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\metopa_fondo_banderas_mapa.png" size="655205">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>mgNnROsjKecDnwsEp9F5aN1sN9RnqUgiFw7OfVUn5o0=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\metopa_griffins_hsm79.png" size="664844">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>kD3oSJvbWH9+bu2bV3eyWoqkiaTQby/DCoxgRuahzvs=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\metopa_n6_informacion.png" size="670658">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>Y4oH9PVrwEAcMl/q2OOZ1kz1JU19layaOKk8PMDQjTo=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\metopa_naval_hospital.png" size="600688">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>j6497qre34Ele/6YIrR0GONq4kh8w/ysEW/LpP5tRxE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\metopa_navsup.png" size="132276">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>pk9ELX0DZDZ7Rgdxx8VlIUWyzTVyYJ7O3KJ8PyvQcfg=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\metopa_sello_emergencias_toro.png" size="99465">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>cFFtIkyppg2KlG0NUc5cE+VlInpQkDa3jRFgb8l51tk=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\metopa_sello_naval_station_toro.png" size="177294">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>qaNv3URg3o1J0DQX7t/trZyV8yTt+SZ843hTQSnYvY8=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\metopa_task_force_68.png" size="555100">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>4rJLGigduppTNen6EUzu/t8fnhGPhcLpnuapIX9cOyw=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\metopa_uss_paul_ignatius_banderas.png" size="197659">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>kgHgOtlgFJPmZUoSeH3OuH8U55D0EA1ww/hqvj7Too0=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\metopa_uss_roosevelt_banderas.png" size="328331">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>0gDYL9UFgU3FMCd9S4l819QqGZjmi+4VzgHSkQMpzmE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\ptblogo.png" size="1595974">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>JDiAp+bVaIb4ud+A+KRcxT31znrMxOeuqq7KPeDMVs8=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\ptblogo.png.png" size="396376">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>N+orCAoEFh9LOmu6sfl089vBhU/IxhQUCZy4GRRQhxo=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\recorte 13.png" size="1573311">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>phBfqc/M0RDSkueqBOqEIJMLkBX5L7gIpaO7didMhzs=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\recorte1.png" size="1382251">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>I8qoO6FR1tFV+mixVXSVvBfwh71myiXDb4FjXHqsDs0=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\recorte10.png" size="1718538">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>nx0IbXe9iEZBQaV60kj0+Ysxi4ECKV6itjj2GuDCAhQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\recorte12.png" size="1604304">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>h6DrcV2dM9uPdtookX50B5KJb9bjVfC+eu7Rby1n5d0=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\recorte14.png" size="1537926">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>0xKtavwCFL5i/UFEjIkDs9tkeLNjR6JPLfOiMSGbHn4=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\recorte15.png" size="1402429">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>8EHfsCmF8aAavAAvE5zWVmr+lx3u145vUDqOtnshiwQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\recorte16.png" size="1541291">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>/1APl5Df8YNJzJbrsdISTQ84Muxoe9cgRVLZY1KGoTc=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\recorte17.png" size="1658077">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>riMTFBSCZtRuTNf6wa/r9OTNkqb+Syuq50l4D0grNa0=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\recorte18.png" size="1621664">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>BP5D50r3rPzZRf1XjlYSmeYPnJrN29Dj6O02Rx7YNRY=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\recorte2.png" size="1601138">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>/jqPaRLa6oIrdagyIr+jFwQh2mYqbpVJ25M/ihGs6NA=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\recorte3.png" size="1311906">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>/lcumuxS6MqvCrPj6FJ1aTpfffFZ5JtyGZgRIFUY/0c=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\recorte4.png" size="1137805">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>XtlLriFS7k1BuvJvkkm02ONN+XTsbmIS4bJPE2B3IvA=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\recorte54.png" size="1290615">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>/23QhFyS/fVrLmfnWe/kFlNHxHVyz/LhqLBm4t12K7Q=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\recorte6.png" size="1556498">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>nqQ9pjVhsih1ol29Fe3otjEolTRAKBg59XgydGgSqyA=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\recorte7.png" size="1667113">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>cUfMXlZ4y/AsfZs2KllLMX+XaWz47yTVPsWZtgNwDHw=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\recorte9.png" size="1725190">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>zAFHDQvhwuQq4R3+N4X4WTtVzom3Nu3Hlb5r/ESmk1U=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\taller_barnizado.png" size="250782">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>RsTe0WWBWkiK8PmhU6GssU+aCvs0mSMOGy0rquzTMtU=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="SQLitePCLRaw.batteries_v2.dll" size="5120">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>4nCf2j7kE33OozmCIfCvzWJB2w6m+lX9MaM2EL54zwI=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="SQLitePCLRaw.core.dll" size="50688">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>wzmVQn7dRPpkHPcC34tjzILLcFTdmE3IJ30V7nyViHQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="SQLitePCLRaw.provider.e_sqlite3.dll" size="36352">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>LnMVo1y4YhMgBlS3F/jL48dkOmvsShBvIvyMdEqUkGw=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="SharpDX.D3DCompiler.dll" size="57856">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>qyDGhqpcMo0zkNAdSdyX9sxWRxGRZq6ce4FIBXvxXSI=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="SharpDX.DXGI.dll" size="147968">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>GMTsibwN7s/JG8t+ofKaJpDpKIADw2bqAnAzdLS21zI=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="SharpDX.Direct2D1.dll" size="495616">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>HkRyV1YspAeY05q0E4pkFy3Hrrkd96fr9SzlmVnDekc=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="SharpDX.Direct3D11.dll" size="282624">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>XBwIVxhA+/S5haBjrGlXEwWWqIg5IKcXT7fFFoJt2rE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="SharpDX.Direct3D9.dll" size="338944">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>aXAe2nQzrAAQq6QWudnCRc14aUdw1LtrdUG4O6zkHVU=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="SharpDX.dll" size="275968">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>UY1FparshMs36D7iz1jFA6tqJf67jEi1MxY0DJZ+hL0=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="SixLabors.Fonts.dll" size="1135616">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>4eLxB+fHj7hZ8bIzgxB6ElrNizp0cBQIUNqm9vbEXZ8=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="System.Data.SQLite.dll" size="397312">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>JpVHIZzvm0znm7iRPTnFnpO//QNxIy6Huia2lkhu9io=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="System.IO.Packaging.dll" size="142136">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>Et3Iv/J5+thWVRp0iU3FK4D6Q31dKzJyLnCuaJkhe3w=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="System.IO.Pipelines.dll" size="77096">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>k6lPDzMEaLkJK7OJ0r6PuNH/A641dkmEHNRc0sn/HYA=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="System.Security.Cryptography.ProtectedData.dll" size="38696">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>eoUTmoOQc971Qro8vYf/aZoE5mO+ADYBKGtaB22nW0g=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="System.Text.Encodings.Web.dll" size="65832">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>gpBRBoyB8KYqPV4ueH9cb7uICJiUDIpt3CQH9HwCYms=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="System.Text.Json.dll" size="676648">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>yrpJr+BN++wa7VUm2sEuxPSEzoU8YYTXf+pXFdD3Ic8=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Visor3D.dll" size="47104">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>f2xDL0bDtTJe1Tz46g2HtQdiv7FL+DnRwKFKrqUTFzM=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Visor3D.exe" size="151552">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>UHL0S+ZRy21dyEskxQ8h37woukhVGQp6HxdBRfPJEvg=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WebView2Loader.dll" size="165464">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>9NgRzaSDrbMyIMWoVsXsjco6CV/eVLRPCOEnmmpe/TM=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="cs\Microsoft.CodeAnalysis.CSharp.resources.dll" size="431776">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>t3Cow53tdu6IMUkSjAs0OiPEkw6MBZmmHqShidRopSw=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="cs\Microsoft.CodeAnalysis.resources.dll" size="47880">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>TdCFqjgkxC5p0ktF3bypz3+fytfcPulWvnmSL6YKTlE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="de\Microsoft.CodeAnalysis.CSharp.resources.dll" size="462600">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>DzuuJuJJY4yiySBMu7vOKxzP6veE9r13txIdFI9nHyk=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="de\Microsoft.CodeAnalysis.resources.dll" size="49944">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>SdSRU0+94khe1mvRSii236GpYXgt3g5Tbfno4PDFy98=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="e_sqlite3.dll" size="1691648">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>3Mursrx+fUMCxE2c5Btwchp9CRT6TSieLzQNOXZq0QI=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="es\Microsoft.CodeAnalysis.CSharp.resources.dll" size="452360">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>rrqQiqETL6OmKXok9SaD20+mvX5/C06sLrifIsU0krE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="es\Microsoft.CodeAnalysis.resources.dll" size="49416">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>DeJfOGAlmToKAxWpTwNHBn2XeXXK5tyivQRewAM6auA=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="fr\Microsoft.CodeAnalysis.CSharp.resources.dll" size="464144">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>PGNISQ6axRIJyBBcMBgcP3mFy2jpy5F+bzkcBo9Fg9w=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="fr\Microsoft.CodeAnalysis.resources.dll" size="49928">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>IaWPoFMJS5WrmprDroIVYzxOwniwYuPBsGrmn0X5UiM=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="it\Microsoft.CodeAnalysis.CSharp.resources.dll" size="457992">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>kORH92PlC/7Qk24Q9sHweURumCqQeeJglekaykeUIfo=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="it\Microsoft.CodeAnalysis.resources.dll" size="49936">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>x9c2YjYDa7fUSklQ1YkVud/0gjXs8Xs499lWR0P9Tt4=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="ja\Microsoft.CodeAnalysis.CSharp.resources.dll" size="506144">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>FopEcYMffbWI6x5hB0DF6Ninaw+CVmqY/LQu+Lt1WtE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="ja\Microsoft.CodeAnalysis.resources.dll" size="53512">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>gZvCeuzR1AqVTtWVBc7YeYs33GRxykGGUIh2xwOWs8c=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="ko\Microsoft.CodeAnalysis.CSharp.resources.dll" size="463648">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>qOqvnqKXmXW+XSI/X7/FgtQmwsI5kOAqzcdrvA0dP/s=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="ko\Microsoft.CodeAnalysis.resources.dll" size="49944">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>tLn7BeDOpx958RAUCOorVedfU9MtNCYMNMYJ0iqWIYs=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="libsql.dll" size="22207788">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>KBiIjTVldDYuRirWffjONbPDig6RTo69zRcNCZg/l68=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="mi_base_de_datos.db" size="13717504">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>DXahjiYM7W/+IgXNt/BMJE23BFRzWEf6gAEdpY1PrZY=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="pl\Microsoft.CodeAnalysis.CSharp.resources.dll" size="464160">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>82gBLuB8bt1J3xehHcUlJFFod6KvpERgDHYpfNI7ijU=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="pl\Microsoft.CodeAnalysis.resources.dll" size="49928">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>0SdxpwF72Zbt1Q3os03Z3gJHTus7m/G2LQShQXi0wFk=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll" size="444680">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>lvZ/XoRr3f3m6VjUULrnKUOBawgApe4YRLTGm5WTo0M=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="pt-BR\Microsoft.CodeAnalysis.resources.dll" size="48928">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>reaRmFNLjGFJrSFgy8DWbOjJ5/Zc30Ulq9SzCE8t2TU=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="ru\Microsoft.CodeAnalysis.CSharp.resources.dll" size="609032">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>JQkxBNccPJgLwLr2wBwHL0L119kY4nXSYB1BuiHDxhI=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="ru\Microsoft.CodeAnalysis.resources.dll" size="60192">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>9iQynEVoeZii9wABgr5Nqzwz8H/L30glBaBHL+0B3uQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="runtimes\win-x64\native\WebView2Loader.dll" size="165464">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>9NgRzaSDrbMyIMWoVsXsjco6CV/eVLRPCOEnmmpe/TM=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="tr\Microsoft.CodeAnalysis.CSharp.resources.dll" size="440584">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>dsH4qL19dIFwzw6bkwOfsrwu4HS6Ge7cEPmpvAJuwZc=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="tr\Microsoft.CodeAnalysis.resources.dll" size="48408">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>Zg+iZhpSTdBUApkXUFCe23LFzOTd7JzcVhJsHhxQvNw=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll" size="391944">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>65/Qhq9A1dbsJBI8Jaal6fabRenbTxqFJptid0yH9LQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="zh-Hans\Microsoft.CodeAnalysis.resources.dll" size="44824">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>lmSHc03b03HM+t1lIain42unSlrXd8dJ35DqJhGCErs=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll" size="391448">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>H0vK7Rf2sYmgpogTqM9fPY0xtiaf0QvMgkud1Fwrmo0=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="zh-Hant\Microsoft.CodeAnalysis.resources.dll" size="44808">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>U3/QPlkMpFApgN/gjVFjpKEV17MwQM1JWnlYGNveMV8=</dsig:DigestValue>
+    </hash>
+  </file>
+<publisherIdentity name="CN=HNOS GONZALEZ SL" issuerKeyHash="8e7ebc670803080e0afb1a5ccd100484e2ad5c32" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>yYAQR2rIusY0I0v3XJA50KrpqUA+X3BLwUOxTykh3Yo=</DigestValue></Reference></SignedInfo><SignatureValue>TB6rYe1qWIKfuBZtx/6FSPFLQYGs54iePY+hlLj7A1AB1PKvW+0SUcRldUD3+fiQEeBk512/O2zujTuSzwMTtAdzcFCmvARhxi3x0EvCNqe31wZood28w0bQN/O+vIjh9RjJTs6aDPTvtQLKQyEt2Y6PhYQphLJeWk3gFmSTyqMKw67LN/WsxlMhM1i5f8AXNuSDIezTUto7j45k/zQYOowyHtqrhgZt6a3sOag3+oWCTjhx7g6PTsgsDdFpemrjdPp2lkHd7WOdxEtnIssZJxsX3tNil+EwVr0gL+GQbgqsiRwkfbaGf7bfc7EZf4qpnXfWNfKtvkbSG9+Y40pNIg==</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>vK/Kpfu+M5vV4hQPI6N41O81O4XqC5B+lpjJYP+SLo37I5y8pp/o6OKwF0fKrsRgdpZQvUb3L+Ti0dN/ieQWCIABFRlBAnCjcykFmgZ6xQbAJ5zKs8D1nsD416zTLrdqMgQwhsJ5c9ZBvpOUDGeGqAI3SaCwPEETs2DhSUvJEb5QFugzIBa37Czvhsj+VgdVHYDqhlvguBxo1AUCwygu9knMghdc3J0TWCqaMVT3mi5hf5Ur9HDtTb3JM/PTFL5KUZzWPEGUGE/ok621vRgPMSOlv+KAiRak64aPFgiIf7CtG5WDCyAuchhUwrqi4xQVnRp2dLBOz+r2mBSfSplHlQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="8add21294fb143c14b705f3e40a9e9aad039905cf74b2334c6bac86a471080c9" Description="" Url=""><as:assemblyIdentity name="HnosGonzalez.exe" version="1.0.0.59" publicKeyToken="0d93dcfd68edd9a4" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=HNOS GONZALEZ SL</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>dOWgAyl3+KWjbV9l+tMz7u1hy+FhttWtcBJv2bU5nLs=</DigestValue></Reference></SignedInfo><SignatureValue>qoO5YDpew53LXK21CxwREh2JgQl6C4AxwNDTno8Hr0PRGj9/PUo9U02/5Nlnf82/dLzidlq52b9xmBjLmrnkk8Zd/jeihGbFN0LDWQzxVLwyWL2Mj5RL5D5rJsqRI0XA3bED9BXWo0BOkoDdE4Aguwe0HjWbmVyZUQfsIN7IgvdxaWbKpnzkMSAi/hY+nZP0pXSpFGOYV3Or0D5ITYx/VM5ls+oQCzVAP9QV5myFzHGS/bXJQtEepVpTqhsz+Y7sk+qgo2iNVdk5pnxjmCvdP84klhHamkhxHaP+TKhiCJohvZpeb/mB9RX+SBB1LOQb64IAg99P318GjrYoT3+jqA==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>vK/Kpfu+M5vV4hQPI6N41O81O4XqC5B+lpjJYP+SLo37I5y8pp/o6OKwF0fKrsRgdpZQvUb3L+Ti0dN/ieQWCIABFRlBAnCjcykFmgZ6xQbAJ5zKs8D1nsD416zTLrdqMgQwhsJ5c9ZBvpOUDGeGqAI3SaCwPEETs2DhSUvJEb5QFugzIBa37Czvhsj+VgdVHYDqhlvguBxo1AUCwygu9knMghdc3J0TWCqaMVT3mi5hf5Ur9HDtTb3JM/PTFL5KUZzWPEGUGE/ok621vRgPMSOlv+KAiRak64aPFgiIf7CtG5WDCyAuchhUwrqi4xQVnRp2dLBOz+r2mBSfSplHlQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIDBjCCAe6gAwIBAgIQPd6ZT5JynIlGEhlTfT4l8TANBgkqhkiG9w0BAQsFADAbMRkwFwYDVQQDDBBITk9TIEdPTlpBTEVaIFNMMB4XDTI2MTAyNzEyMjg0NVoXDTM2MTAyNzEyMzg0NVowGzEZMBcGA1UEAwwQSE5PUyBHT05aQUxFWiBTTDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALyvyqX7vjOb1eIUDyOjeNTvNTuF6guQfpaYyWD/ki6N+yOcvKaf6OjisBdHyq7EYHaWUL1G9y/k4tHTf4nkFgiAARUZQQJwo3MpBZoGesUGwCecyrPA9Z7A+Nes0y63ajIEMIbCeXPWQb6TlAxnhqgCN0mgsDxBE7Ng4UlLyRG+UBboMyAWt+ws74bI/lYHVR2A6oZb4LgcaNQFAsMoLvZJzIIXXNydE1gqmjFU95ouYX+VK/Rw7U29yTPz0xS+SlGc1jxBlBhP6JOttb0YDzEjpb/igIkWpOuGjxYIiH+wrRuVgwsgLnIYVMK6ouMUFZ0adnSwTs/q9pgUn0qZR5UCAwEAAaNGMEQwDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUFBwMDMB0GA1UdDgQWBBSOfrxnCAMIDgr7GlzNEASE4q1cMjANBgkqhkiG9w0BAQsFAAOCAQEANrDTUzKB3io5ON6ukM/pf4o7+vy7rX01L6pkPLlSUhjWTkm3UxpSp9Bq1Ul+KUGf/LKUICeHQzoAp6J0LuRiLoPRFQ9HboeJWGRH/JORR0/66Gsul/hbfzKsSCINJ3KzFPPEpeiiTEQztd9PGApoOJAvrl6C4zG5iFR6AtqdNT4tTxehcGR19U247pNwFM3bJuii9jiL39xdNgoZcLGUQJ3alk6gRLPuZrk5MQrsa4bCRn5CbG595A+tBMxf7ZDRoDKC6Mju4cZOHF3KaQ1MBZUn6+mttiRbiM4NitbaXJQg9rrWYeOY2usVim/MHF3hRtQBPYKinrnmWR6T4n6nmA==</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
